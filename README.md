@@ -437,23 +437,3 @@ Navigate to **http://localhost:3000** in your browser. Create an account and sta
 | **Service/Repository pattern** | Clean separation of concerns; business logic lives in services, data access in repositories |
 
 ---
-
-## 🤝 Contributing
-
-Contributions are welcome! Please read the [CONTRIBUTING.md](CONTRIBUTING.md) guide for setup instructions, coding standards, and pull request guidelines.
-
----
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
----
-
-<div align="center">
-
-**Built with ❤️ using Spring Boot + React**
-
-*If you found this project useful, please consider giving it a ⭐*
-
-</div>
