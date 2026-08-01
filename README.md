@@ -1,6 +1,6 @@
 <div align="center">
 
-# 💬 Chattingo
+# 💬 FlowTalk
 
 ### A Modern Real-Time Chat Application
 
