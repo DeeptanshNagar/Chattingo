@@ -11,7 +11,7 @@
 [![JWT](https://img.shields.io/badge/JWT-Auth-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)](https://jwt.io/)
 [![Java](https://img.shields.io/badge/Java-17-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://openjdk.org/)
 
-**Chattingo** is a full-stack, production-ready real-time messaging platform built with **Spring Boot** and **React**. It features instant messaging via **WebSockets**, secure **JWT authentication**, group chats, user profiles, and a responsive Material UI interface — demonstrating end-to-end full-stack engineering skills.
+**FlowTalk** is a full-stack, production-ready real-time messaging platform built with **Spring Boot** and **React**. It features instant messaging via **WebSockets**, secure **JWT authentication**, group chats, user profiles, and a responsive Material UI interface — demonstrating end-to-end full-stack engineering skills.
 
 [Features](#-features) · [Architecture](#-architecture) · [Tech Stack](#-tech-stack) · [Getting Started](#-getting-started) · [API Reference](#-api-reference) · [Contributing](CONTRIBUTING.md)
 
